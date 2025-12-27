@@ -1,0 +1,19 @@
+[2025-12-27T03:11:13.942Z] STARTING SECURITY CLEANUP & DATABASE WIPE
+[2025-12-27T03:11:13.952Z] Deleted 3 records from 'agreements' table.
+[2025-12-27T03:11:13.954Z] Error clearing volunteers: SQLITE_MISUSE: Database handle is closed
+[2025-12-27T03:11:28.694Z] STARTING SECURITY CLEANUP & DATABASE WIPE
+[2025-12-27T03:11:28.703Z] Deleted 3 records from 'agreements' table.
+[2025-12-27T03:11:28.705Z] Deleted 4 records from 'volunteers' table.
+[2025-12-27T03:11:28.706Z] Deleted 3 files from 'uploads' directory.
+[2025-12-27T03:11:28.714Z] Database wipe completed successfully.
+[2025-12-27T03:11:28.757Z] Generated new admin credential hash.
+[2025-12-27T03:11:28.759Z] New Admin Password: TGAITE_Secured_2026!
+[2025-12-27T03:11:28.760Z] New Hash (Salt:Hash): 63de5d69947f0803d30041b8b7cc5968:281ee769b09216ff2a907276c6430a1405cb1a46cdd72db7ae364adc450787e46ff47dd9788e41f0dda1cf97a02f52c2b1ac680e51bf4cdd6294fff5fe95eab8
+[2025-12-27T03:12:35.336Z] STARTING SECURITY CLEANUP & DATABASE WIPE
+[2025-12-27T03:12:35.344Z] Deleted 0 records from 'agreements' table.
+[2025-12-27T03:12:35.345Z] Deleted 3 records from 'volunteers' table.
+[2025-12-27T03:12:35.346Z] Deleted 0 files from 'uploads' directory.
+[2025-12-27T03:12:35.348Z] Database wipe completed successfully.
+[2025-12-27T03:12:35.383Z] Generated new admin credential hash.
+[2025-12-27T03:12:35.384Z] New Admin Password: TGAITE_Secured_2026!
+[2025-12-27T03:12:35.384Z] New Hash (Salt:Hash): 9d6704a8e2f53ae97701f5f8f3a11233:b0da9302d74c9e366f5b44026eeee8035843c1857e9ef65345d6f3aa38c83686624141f9e436fb857d6c5aa88375da5e025f9c6f39fbca88716baa3318927938
